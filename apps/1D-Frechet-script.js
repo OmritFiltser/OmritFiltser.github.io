@@ -10,8 +10,6 @@ const blueRemoveButton = document.getElementById('blue-remove-last');
 const redRemoveButton = document.getElementById('red-remove-last');
 const frechetDistance = document.getElementById('frechet-distance');
 const distanceTable = document.getElementById('distance-table');
-const redLineContainer = document.getElementById('red-line-container');
-const markCellsContainer = document.getElementById('mark-cells-container');
 const deltaInput = document.getElementById('delta-input');
 const markCellsButton = document.getElementById('mark-cells-button');
 const saveButton = document.getElementById('save-button');
@@ -31,10 +29,10 @@ function addPoint(line, sequence, x) {
 }
 
 function removeLastPoint(line, sequence) {
-//alert("removeLastPoint");
-line.removeChild(line.lastChild);
+  if (!sequence.length) return;
+  line.lastElementChild.remove();
   sequence.pop();
-refresh();
+  refresh();
 }
 
 function pickRandomPoints(line, sequence, count) {
@@ -42,12 +40,11 @@ function pickRandomPoints(line, sequence, count) {
     const x = Math.floor(Math.random() * 1000);
     addPoint(line, sequence, x);
   }
-refresh();
+  refresh();
 }
 
 blueLine.addEventListener('click', (event) => {
-//alert("addBluePoint");  
-const x = event.offsetX;
+  const x = event.offsetX;
   addPoint(blueLine, bluePoints, x);
   refresh();
 });
@@ -58,24 +55,19 @@ randomBlueButton.addEventListener('click', () => {
 });
 
 blueClearButton.addEventListener('click', () => {
-  // Clear existing points
-      clearPoints(blueLine);
-bluePoints = [];
-refresh();
+  clearPoints(blueLine);
+  bluePoints = [];
+  refresh();
 });
 
 blueRemoveButton.addEventListener('click', () => {
-//alert("blueRemove"); 
-  // Clear existing points
-       removeLastPoint(blueLine, bluePoints);
- refresh();
+  removeLastPoint(blueLine, bluePoints);
 });
 
 redLine.addEventListener('click', (event) => {
-//alert("addRedPoint"); 
   const x = event.offsetX;
   addPoint(redLine, redPoints, x);
- refresh();
+  refresh();
 });
 
 randomRedButton.addEventListener('click', () => {
@@ -84,17 +76,13 @@ randomRedButton.addEventListener('click', () => {
 });
 
 redClearButton.addEventListener('click', () => {
-// Clear existing points
-      clearPoints(redLine);
-redPoints = [];
-refresh();
+  clearPoints(redLine);
+  redPoints = [];
+  refresh();
 });
 
 redRemoveButton.addEventListener('click', () => {
-//alert("redRemove"); 
-  // Clear existing points
-       removeLastPoint(redLine, redPoints);
- refresh();
+  removeLastPoint(redLine, redPoints);
 });
 
 function discreteFrechetDistance(P, Q) {
@@ -209,16 +197,18 @@ function loadData(file) {
   reader.onload = (event) => {
     try {
       const data = JSON.parse(event.target.result);
-      bluePoints = data.blue || [];
-      redPoints = data.red || [];
+      const valid = points => Array.isArray(points) &&
+        points.every(x => Number.isFinite(x) && x >= 0 && x <= 1000);
+      if (!valid(data.blue) || !valid(data.red)) throw new Error('Invalid point sequence');
 
-      // Clear existing points
+      // addPoint records each coordinate as it draws it.
       clearPoints(blueLine);
       clearPoints(redLine);
-
-      // Add loaded points to lines
-      bluePoints.forEach(x => addPoint(blueLine, bluePoints, x));
-      redPoints.forEach(x => addPoint(redLine, redPoints, x));
+      bluePoints = [];
+      redPoints = [];
+      data.blue.forEach(x => addPoint(blueLine, bluePoints, x));
+      data.red.forEach(x => addPoint(redLine, redPoints, x));
+      refresh();
 
     } catch (error) {
       console.error('Error parsing JSON data:', error);
@@ -254,7 +244,12 @@ loadFile.addEventListener('change', (event) => {
 });
 
 function refresh() {
-   const df = discreteFrechetDistance(redPoints, bluePoints);
+  if (!redPoints.length || !bluePoints.length) {
+    distanceTable.replaceChildren();
+    frechetDistance.textContent = 'Add points to both sequences to calculate the distance.';
+    return;
+  }
+  const df = discreteFrechetDistance(redPoints, bluePoints);
   frechetDistance.textContent = `Discrete Frechet Distance: ${df}`;
-  createDistanceTable(redPoints, bluePoints, df); // Pass df to the function
+  createDistanceTable(redPoints, bluePoints, df);
 }

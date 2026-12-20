@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Triangulation of a concave polygon</title>
+  <path fill="#57274e" d="M3 17 28 22 49 4 59 44 21 60 5 44 16 34Z"/>
+  <path fill="#b44775" d="M3 17 28 22 16 34Z"/>
+  <path fill="#e59bb4" d="M28 22 49 4 59 44Z"/>
+  <path fill="#b44775" d="M16 34 59 44 21 60Z"/>
+  <path fill="#e59bb4" d="M16 34 21 60 5 44Z"/>
+  <path d="M21 60 16 34 28 22 59 44 16 34" fill="none" stroke="#fffbfc" stroke-width="1.45"/>
+</svg>

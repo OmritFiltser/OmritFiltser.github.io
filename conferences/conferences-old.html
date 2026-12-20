@@ -229,6 +229,7 @@
                      a.href =  row.c[colIndexI].v; // Use the RAW value for the URL
                     a.textContent = eventName;
                     a.target = "_blank";
+                    a.rel = "noopener noreferrer";
                     eventTd.appendChild(a);
                 } else {
                     eventTd.textContent = eventName;

@@ -98,7 +98,7 @@
 <p><img src="images/11/approx_path.jpg" align="left" width="45%">
 כל האלגוריתמים שראינו עד כה בקורס שימשו לחישוב פתרון אופטימלי מדויק לבעיה נתונה. למשל, ביחידה הקודמת כאשר רצינו לחשב את המסלול הקצר ביותר לרובוט מנקודת התחלה <span class="math inline">\(p_{start}\)</span> לנקודת סיום <span class="math inline">\(p_{goal}\)</span> בסביבה עם מכשולים, הפתרון שהחזיר האלגוריתם היה אופטימלי: כל מסלול אחר מ-<span class="math inline">\(p_{start}\)</span> ל-<span class="math inline">\(p_{goal}\)</span> ללא התנגשויות במכשולים הוא באורך גדול או שווה למסלול שהחזיר האלגוריתם. זמן הריצה של האלגוריתם שראינו הוא קרוב לריבועי, <span class="math inline">\(O(n^2\log n)\)</span>, והוא עלול להיות לא מעשי ליישומים מסוימים שבהם <span class="math inline">\(n\)</span> גדול מאוד.
 לפעמים נהיה מוכנים להתפשר על הדיוק של הפתרון בתמורה לשיפור בזמני הריצה או בסיבוכיות הזיכרון. למשל, נתפשר על כך שהמסלול שיחזיר האלגוריתם לא יהיה הקצר ביותר, אלא לכל היותר באורך פי שניים מאורך המסלול הקצר ביותר, בתמורה לכך שזמן הריצה יהיה קרוב ללינארי. אלגוריתם מסוג זה נקרא <strong>אלגוריתם קירוב</strong>.</p>
-<p>שימו לב שאלגוריתמי הקירוב שנדבר עליהם ביחידה זו הם לא אלגוריתמי קירוב לבעיות NP-קשות, אלא דווקא לבעיות שאפשר לפתור בזמן פולינומי. בעיות רבות בגיאומטריה חישובית ניתנות לפתרון בזמן פולינומי כאשר הממד <span class="math inline">\(d\)</span> הוא קבוע (ובזמן כמעט לינארי כאשר <span class="math inline">\(d=2\)</span> או <span class="math inline">\(d=3\)</span>), אך זמן הריצה של הפתרונות הללו תלוי אקספוננציאלית ב-<span class="math inline">\(d\)</span>, מה שהופך אותם לבלתי מעשיים בממדים גבוהים. תופעה מפורסמת זו נקראת <strong>קללת הממד</strong> (<a href="https://en.wikipedia.org/wiki/Curse_of_dimensionality">curse of dimensionality</a>).</p>
+<p>שימו לב שאלגוריתמי הקירוב שנדבר עליהם ביחידה זו הם לא אלגוריתמי קירוב לבעיות NP-קשות, אלא דווקא לבעיות שאפשר לפתור בזמן פולינומי. בעיות רבות בגיאומטריה חישובית ניתנות לפתרון בזמן פולינומי כאשר הממד <span class="math inline">\(d\)</span> הוא קבוע (ובזמן כמעט לינארי כאשר <span class="math inline">\(d=2\)</span> או <span class="math inline">\(d=3\)</span>), אך זמן הריצה של הפתרונות הללו תלוי אקספוננציאלית ב-<span class="math inline">\(d\)</span>, מה שהופך אותם לבלתי מעשיים בממדים גבוהים. תופעה מפורסמת זו נקראת <strong>קללת הממד</strong> (<a href="https://en.wikipedia.org/wiki/Curse_of_dimensionality" target="_blank" rel="noopener noreferrer">curse of dimensionality</a>).</p>
 דוגמה אחת לכך היא בעיית Euclidean MST (עץ פורש מינימלי אוקלידי). עבור אוסף של <strong>נקודות במישור</strong>, ניתן למצוא עץ פורש מינימלי של הגרף המלא עליהן (כאשר משקלי הצלעות הם המרחקים בין הנקודות) בזמן <span class="math inline">\(O(n\log n)\)</span>. לעומת זאת, בממד 3 ומעלה זמן הריצה גדל במידה ניכרת, והוא הולך ומתקרב ל-<span class="math inline">\(O(n^2)\)</span> ככל שהממד גדל. בהמשך היחידה נראה שניתן לחשב קירוב ל-EMST בזמן <span class="math inline">\(O(n\log n)\)</span> לכל ממד קבוע.
 <center>
 <img src="images/11/EMST.jpg" align="center" width="80%">
@@ -267,10 +267,10 @@
 <h3>
 <span class="header-section-number">11.3.1</span> סימולציית N הגופים<a class="anchor" aria-label="anchor" href="#N-body"><i class="fas fa-link"></i></a>
 </h3>
-<p>סימולציית N הגופים (<a href="https://en.wikipedia.org/wiki/N-body_simulation">N-body simulation</a>) משמשת לפתרון של בעיה נפוצה וחשובה במגוון תחומים בפיזיקה. משתמשים בסימולציה מהסוג הזה כאשר מעוניינים למדל מערכת פיזיקלית דינמית המערבת מספר רב של גופים המשפיעים זה על זה (למשל גרמי שמיים וכוחות הכבידה שלהם). ניתן לבצע חישובים מדויקים של התנועה המתקבלת מהאינטראקציה ההדדית בין שני גופים, אך כבר עבור מערכת של שלושה גופים החישובים נעשים מורכבים מדי, ולכן משתמשים בסימולציה מקורבת של המערכת.</p>
+<p>סימולציית N הגופים (<a href="https://en.wikipedia.org/wiki/N-body_simulation" target="_blank" rel="noopener noreferrer">N-body simulation</a>) משמשת לפתרון של בעיה נפוצה וחשובה במגוון תחומים בפיזיקה. משתמשים בסימולציה מהסוג הזה כאשר מעוניינים למדל מערכת פיזיקלית דינמית המערבת מספר רב של גופים המשפיעים זה על זה (למשל גרמי שמיים וכוחות הכבידה שלהם). ניתן לבצע חישובים מדויקים של התנועה המתקבלת מהאינטראקציה ההדדית בין שני גופים, אך כבר עבור מערכת של שלושה גופים החישובים נעשים מורכבים מדי, ולכן משתמשים בסימולציה מקורבת של המערכת.</p>
 <center>
 <img src="images/11/N-body_simulation.gif" width="75%"><br>
-סימולציה של N גופים, קרדיט: <a href="https://github.com/n3a9/nbody-simulation" class="uri">https://github.com/n3a9/nbody-simulation</a>
+סימולציה של N גופים, קרדיט: <a href="https://github.com/n3a9/nbody-simulation" class="uri" target="_blank" rel="noopener noreferrer">https://github.com/n3a9/nbody-simulation</a>
 </center>
 <p><br></p>
 <p>כדי לחשב את התנועה של גוף יחיד בסימולציה של <span class="math inline">\(n\)</span> גופים, יש לחשב את הכוחות שמפעילים עליו <span class="math inline">\(n-1\)</span> הגופים האחרים. כלומר עבור גוף אחד נדרשים לנו <span class="math inline">\(\Omega(n)\)</span> חישובים, ולכן נדרשים לנו <span class="math inline">\(\Omega(n^2)\)</span> חישובים בסך הכול. האם יש דרך מהירה יותר לחישוב?
@@ -466,7 +466,7 @@
 <div id="מעניין-לדעת-ה-stretch-של-גרף-דלוני" class="section level4 unnumbered">
 <h4>מעניין לדעת: ה-stretch של גרף דלוני<a class="anchor" aria-label="anchor" href="#%D7%9E%D7%A2%D7%A0%D7%99%D7%99%D7%9F-%D7%9C%D7%93%D7%A2%D7%AA-%D7%94-stretch-%D7%A9%D7%9C-%D7%92%D7%A8%D7%A3-%D7%93%D7%9C%D7%95%D7%A0%D7%99"><i class="fas fa-link"></i></a>
 </h4>
-<p>בשנת 1992 הראו זוג החוקרים (<a href="https://link.springer.com/article/10.1007/BF02187821">Keil and Gutwin</a>) שגרף דלוני הוא <span class="math inline">\(t\)</span>-פורש עבור
+<p>בשנת 1992 הראו זוג החוקרים (<a href="https://link.springer.com/article/10.1007/BF02187821" target="_blank" rel="noopener noreferrer">Keil and Gutwin</a>) שגרף דלוני הוא <span class="math inline">\(t\)</span>-פורש עבור
 <span class="math inline">\(t=4\pi\sqrt{3}/9\approx 2.41\)</span>.
 זהו רק חסם עליון על <span class="math inline">\(t\)</span>, כלומר ייתכן שגרף דלוני הוא <span class="math inline">\(t\)</span>-פורש עבור <span class="math inline">\(t\)</span> קטן יותר מ-2.41. במשך שנים רווחה ההשערה שגרף דלוני הוא <span class="math inline">\(\pi/2\)</span>-פורש, עד שבשנת 2008 היא הוכחה כשגויה, והחסם התחתון עומד כרגע על קצת יותר מ-<span class="math inline">\(\pi/2\)</span>. אחת השאלות הפתוחות החשובות ביותר בתחום היא סגירת הפער בין החסם העליון לתחתון.</p>
 </div>
@@ -581,7 +581,7 @@
   </div>
 
   <div class="col-12 col-md-6 mt-3">
-    <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>
+    <p>This book was built by the <a class="text-light" href="https://bookdown.org" target="_blank" rel="noopener noreferrer">bookdown</a> R package.</p>
   </div>
 
 </div></div>

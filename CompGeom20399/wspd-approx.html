@@ -15,14 +15,14 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="יחידה 11 WSPD ואלגוריתמי קירוב גיאומטריים | גיאומטריה חישובית">
 <meta name="twitter:description" content="11.1 חלק 1: הקדמה  11.1.1 מה ביחידה?  WSPD ואלגוריתמי קירוב גיאומטריים ביחידה זו נלמד חלקים מהפרק השלישי בספר Geometric Approximation Algorithms מאת פרופ’ שריאל הר-פלד. פרק זה יספק לנו הצצה לתחום...">
-<!-- JS --><script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" crossorigin="anonymous"></script><script src="https://kit.fontawesome.com/6ecbd6c532.js" crossorigin="anonymous"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet">
-<script src="libs/bootstrap-4.6.0/bootstrap.bundle.min.js"></script><script src="libs/bs3compat-0.7.0/transition.js"></script><script src="libs/bs3compat-0.7.0/tabs.js"></script><script src="libs/bs3compat-0.7.0/bs3compat.js"></script><link href="libs/bs4_book-1.0.0/bs4_book.css" rel="stylesheet">
-<script src="libs/bs4_book-1.0.0/bs4_book.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/autocomplete.js/0.38.0/autocomplete.jquery.min.js" integrity="sha512-GU9ayf+66Xx2TmpxqJpliWbT5PiGYxpaG8rfnBEk1LL8l1KGkRShhngwdXK1UgqhAzWpZHSiYPc09/NwDQIGyg==" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js" integrity="sha512-5CYOlHXGh6QpOFA/TeTylKLWfB3ftPsde7AnmhuitiTX4K5SqCLBeKro6sPS8ilsz1Q4NRx3v8Ko2IBiszzdww==" crossorigin="anonymous"></script><!-- CSS --><style type="text/css">
+<!-- JS --><script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" crossorigin="anonymous"></script><script src="https://kit.fontawesome.com/6ecbd6c532.js" crossorigin="anonymous"></script><script src="../CG/libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link href="../CG/libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet">
+<script src="../CG/libs/bootstrap-4.6.0/bootstrap.bundle.min.js"></script><script src="../CG/libs/bs3compat-0.7.0/transition.js"></script><script src="../CG/libs/bs3compat-0.7.0/tabs.js"></script><script src="../CG/libs/bs3compat-0.7.0/bs3compat.js"></script><link href="../CG/libs/bs4_book-1.0.0/bs4_book.css" rel="stylesheet">
+<script src="../CG/libs/bs4_book-1.0.0/bs4_book.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/autocomplete.js/0.38.0/autocomplete.jquery.min.js" integrity="sha512-GU9ayf+66Xx2TmpxqJpliWbT5PiGYxpaG8rfnBEk1LL8l1KGkRShhngwdXK1UgqhAzWpZHSiYPc09/NwDQIGyg==" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js" integrity="sha512-5CYOlHXGh6QpOFA/TeTylKLWfB3ftPsde7AnmhuitiTX4K5SqCLBeKro6sPS8ilsz1Q4NRx3v8Ko2IBiszzdww==" crossorigin="anonymous"></script><!-- CSS --><style type="text/css">
     
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
   </style>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../CG/style.css">
 </head>
 <body data-spy="scroll" data-target="#toc">
 
@@ -95,18 +95,18 @@
 <h3>
 <span class="header-section-number">11.1.2</span> אלגוריתמי קירוב גיאומטריים<a class="anchor" aria-label="anchor" href="#geometric-approx"><i class="fas fa-link"></i></a>
 </h3>
-<p><img src="images/11/approx_path.jpg" align="left" width="45%">
+<p><img src="../CG/images/11/approx_path.jpg" align="left" width="45%">
 כל האלגוריתמים שראינו עד כה בקורס שימשו לחישוב פתרון אופטימלי מדויק לבעיה נתונה. למשל, ביחידה הקודמת כאשר רצינו לחשב את המסלול הקצר ביותר לרובוט מנקודת התחלה <span class="math inline">\(p_{start}\)</span> לנקודת סיום <span class="math inline">\(p_{goal}\)</span> בסביבה עם מכשולים, הפתרון שהחזיר האלגוריתם היה אופטימלי: כל מסלול אחר מ-<span class="math inline">\(p_{start}\)</span> ל-<span class="math inline">\(p_{goal}\)</span> ללא התנגשויות במכשולים הוא באורך גדול או שווה למסלול שהחזיר האלגוריתם. זמן הריצה של האלגוריתם שראינו הוא קרוב לריבועי, <span class="math inline">\(O(n^2\log n)\)</span>, והוא עלול להיות לא מעשי ליישומים מסוימים שבהם <span class="math inline">\(n\)</span> גדול מאוד.
 לפעמים נהיה מוכנים להתפשר על הדיוק של הפתרון בתמורה לשיפור בזמני הריצה או בסיבוכיות הזיכרון. למשל, נתפשר על כך שהמסלול שיחזיר האלגוריתם לא יהיה הקצר ביותר, אלא לכל היותר באורך פי שניים מאורך המסלול הקצר ביותר, בתמורה לכך שזמן הריצה יהיה קרוב ללינארי. אלגוריתם מסוג זה נקרא <strong>אלגוריתם קירוב</strong>.</p>
-<p>שימו לב שאלגוריתמי הקירוב שנדבר עליהם ביחידה זו הם לא אלגוריתמי קירוב לבעיות NP-קשות, אלא דווקא לבעיות שאפשר לפתור בזמן פולינומי. בעיות רבות בגיאומטריה חישובית ניתנות לפתרון בזמן פולינומי כאשר הממד <span class="math inline">\(d\)</span> הוא קבוע (ובזמן כמעט לינארי כאשר <span class="math inline">\(d=2\)</span> או <span class="math inline">\(d=3\)</span>), אך זמן הריצה של הפתרונות הללו תלוי אקספוננציאלית ב-<span class="math inline">\(d\)</span>, מה שהופך אותם לבלתי מעשיים בממדים גבוהים. תופעה מפורסמת זו נקראת <strong>קללת הממד</strong> (<a href="https://en.wikipedia.org/wiki/Curse_of_dimensionality">curse of dimensionality</a>).</p>
+<p>שימו לב שאלגוריתמי הקירוב שנדבר עליהם ביחידה זו הם לא אלגוריתמי קירוב לבעיות NP-קשות, אלא דווקא לבעיות שאפשר לפתור בזמן פולינומי. בעיות רבות בגיאומטריה חישובית ניתנות לפתרון בזמן פולינומי כאשר הממד <span class="math inline">\(d\)</span> הוא קבוע (ובזמן כמעט לינארי כאשר <span class="math inline">\(d=2\)</span> או <span class="math inline">\(d=3\)</span>), אך זמן הריצה של הפתרונות הללו תלוי אקספוננציאלית ב-<span class="math inline">\(d\)</span>, מה שהופך אותם לבלתי מעשיים בממדים גבוהים. תופעה מפורסמת זו נקראת <strong>קללת הממד</strong> (<a href="https://en.wikipedia.org/wiki/Curse_of_dimensionality" target="_blank" rel="noopener noreferrer">curse of dimensionality</a>).</p>
 דוגמה אחת לכך היא בעיית Euclidean MST (עץ פורש מינימלי אוקלידי). עבור אוסף של <strong>נקודות במישור</strong>, ניתן למצוא עץ פורש מינימלי של הגרף המלא עליהן (כאשר משקלי הצלעות הם המרחקים בין הנקודות) בזמן <span class="math inline">\(O(n\log n)\)</span>. לעומת זאת, בממד 3 ומעלה זמן הריצה גדל במידה ניכרת, והוא הולך ומתקרב ל-<span class="math inline">\(O(n^2)\)</span> ככל שהממד גדל. בהמשך היחידה נראה שניתן לחשב קירוב ל-EMST בזמן <span class="math inline">\(O(n\log n)\)</span> לכל ממד קבוע.
 <center>
-<img src="images/11/EMST.jpg" align="center" width="80%">
+<img src="../CG/images/11/EMST.jpg" align="center" width="80%">
 </center>
 <p><br></p>
 מובן שקיימים גם אלגוריתמי קירוב גיאומטריים לבעיות שהן NP-קשות. דוגמה מפורסמת לכך היא בעיית הסוכן הנוסע (TSP - Traveling Salesman Problem): בהינתן אוסף של נקודות במישור, יש למצוא את המסלול הקצר ביותר שעובר בכולן. זו בעיה NP-קשה, אך קיימים עבורה אלגוריתמים יעילים מאוד בעלי פקטור קירוב קבוע, כמו שתוכיחו בתרגיל הבא.
 <center>
-<img src="images/11/TSP.jpg" align="center" width="80%">
+<img src="../CG/images/11/TSP.jpg" align="center" width="80%">
 </center>
 <div id="תרגיל-אלגוריתם-קירוב-2-לבעיית-הסוכן-הנוסע-במישור" class="section level4 unnumbered">
 <h4>תרגיל: אלגוריתם קירוב-2 לבעיית הסוכן הנוסע במישור<a class="anchor" aria-label="anchor" href="#%D7%AA%D7%A8%D7%92%D7%99%D7%9C-%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D-%D7%A7%D7%99%D7%A8%D7%95%D7%91-2-%D7%9C%D7%91%D7%A2%D7%99%D7%99%D7%AA-%D7%94%D7%A1%D7%95%D7%9B%D7%9F-%D7%94%D7%A0%D7%95%D7%A1%D7%A2-%D7%91%D7%9E%D7%99%D7%A9%D7%95%D7%A8"><i class="fas fa-link"></i></a>
@@ -161,7 +161,7 @@
 <p>ביחידה זו לא נגביל את עצמנו למישור האוקלידי, ונתייחס למרחבים מממד <span class="math inline">\(d\)</span> כלשהו, כאשר <strong><span class="math inline">\(d\)</span> הוא קבוע</strong> שאינו תלוי בגודל הקלט (המשמעות היא ש-<span class="math inline">\(2^d\)</span> למשל, הוא מספר קבוע).</p>
 המבנה ההיררכי שנראה מייד מחלק את המרחב לתאים שכל אחד מהם הוא <strong>היפרקובייה</strong> – זוהי הכללה של מושג הקובייה לממד כללי: הקודקודים של היפרקוביית היחידה מממד <span class="math inline">\(d\)</span> הם <span class="math inline">\(2^d\)</span> הנקודות מממד <span class="math inline">\(d\)</span> שכל הקואורדינטות שלהן הן 0 או 1. להיפרקובייה יש צלע המחברת זוג קודקודים כאלו, אם ורק אם הם שונים זה מזה בקואורדינטה אחת בלבד. היפרקובייה כללית מתקבלת באמצעות הזזה, סיבוב, או שינוי קנה מידה (scaling) של היפרקוביית היחידה.
 <center>
-<img src="images/11/hypercube2.jpg" align="center" width="100%">
+<img src="../CG/images/11/hypercube2.jpg" align="center" width="100%">
 </center>
 <p><br></p>
 </div>
@@ -177,7 +177,7 @@
 </ul>
 <p>עבור <span class="math inline">\(d=2\)</span>, ההיפרקובייה היא ריבוע, ובכל שלב ברקורסיה נחלק ריבוע לארבעה רביעים: NE, NW, SW, SE (כמו באיור למטה). מכאן שמו של המבנה – עץ רביעים, או באנגלית quadtree.</p>
 <center>
-<img src="images/11/quadtree.jpg" align="center" width="80%">
+<img src="../CG/images/11/quadtree.jpg" align="center" width="80%">
 </center>
 </div>
 <div id="ענו-על-השאלה-הבאה-42" class="section level4 unnumbered">
@@ -185,12 +185,12 @@
 </h4>
 <p>השלימו את עץ הרביעים שבאיור.</p>
 <center>
-<img src="images/11/quadtree_q.jpg" style="width:80.0%">
+<img src="../CG/images/11/quadtree_q.jpg" style="width:80.0%">
 </center>
 <details><summary>
 (פתרון)
 </summary><center>
-<img src="images/11/quadtree_ans.jpg" style="width:80.0%">
+<img src="../CG/images/11/quadtree_ans.jpg" style="width:80.0%">
 </center>
 </details>
 </div>
@@ -200,7 +200,7 @@
 <span class="header-section-number">11.2.2</span> עץ רביעים דחוס (compressed quadtree)<a class="anchor" aria-label="anchor" href="#compressed-quadtree"><i class="fas fa-link"></i></a>
 </h3>
 <p>המבנה שתיארנו בעמוד הקודם נוטה להיות יעיל מאוד באופן מעשי, אך צריך לשים לב לשני עניינים חשובים שעלולים לגרום לכך שזמן הריצה יהיה גדול מאוד במקרים מסוימים.</p>
-<p><img src="images/11/trivial_path.jpg" align="left" width="45%">
+<p><img src="../CG/images/11/trivial_path.jpg" align="left" width="45%">
 הראשון הוא שמספר הצמתים בעץ יכול להיות גדול הרבה יותר מ-<span class="math inline">\(O(n)\)</span>. לדוגמה, אם בתא כלשהו כל הנקודות קרובות מאוד זו לזו יחסית לגודל התא, כמו באיור משמאל, אז העץ יכיל מסלול ארוך מאוד שמוביל לנקודות האלו, שבו לכל צומת יהיה רק בן אחד (מתוך <span class="math inline">\(2^d\)</span>) שהוא צומת פנימי בעץ.</p>
 <div id="תרגיל-מספר-הצמתים-במקרה-הגרוע" class="section level4 unnumbered">
 <h4>תרגיל: מספר הצמתים במקרה הגרוע<a class="anchor" aria-label="anchor" href="#%D7%AA%D7%A8%D7%92%D7%99%D7%9C-%D7%9E%D7%A1%D7%A4%D7%A8-%D7%94%D7%A6%D7%9E%D7%AA%D7%99%D7%9D-%D7%91%D7%9E%D7%A7%D7%A8%D7%94-%D7%94%D7%92%D7%A8%D7%95%D7%A2"><i class="fas fa-link"></i></a>
@@ -212,7 +212,7 @@
 </h4>
 <p>ניתן להקטין את מספר הצמתים בעץ עד כדי <span class="math inline">\(O(n)\)</span> בעזרת תהליך של דחיסת מסלולים. הרעיון הוא לכווץ כל מסלול “טריוויאלי” כזה לצומת יחיד. העץ שמתקבל אחרי דחיסה של כל המסלולים הטריוויאליים נקרא <strong>עץ רביעים דחוס (compressed quadtree)</strong>, ומכיוון שלכל צומת פנימי בו יש לפחות שני בנים שתת-העץ המושרש בהם מכיל תא עם נקודה מ-<span class="math inline">\(P\)</span>, מספר הצמתים הפנימיים הוא לכל היותר <span class="math inline">\(n-1\)</span>, ולכן מספר הצמתים הכולל בעץ הוא <span class="math inline">\(O(n)\)</span>.</p>
 <center>
-<img src="images/11/compressed_quadtree.jpg" align="center" width="100%">
+<img src="../CG/images/11/compressed_quadtree.jpg" align="center" width="100%">
 </center>
 </div>
 <div id="זמן-בניית-העץ" class="section level4 unnumbered">
@@ -254,7 +254,7 @@
 <div id="הוכחת-ה-packing-lemma" class="section level4 unnumbered">
 <h4>הוכחת ה-packing lemma<a class="anchor" aria-label="anchor" href="#%D7%94%D7%95%D7%9B%D7%97%D7%AA-%D7%94-packing-lemma"><i class="fas fa-link"></i></a>
 </h4>
-<p><img src="images/11/packing.jpg" align="left" width="45%">
+<p><img src="../CG/images/11/packing.jpg" align="left" width="45%">
 נשים לב שאוסף הנקודות שנמצאות במרחק <span class="math inline">\(r\)</span> מהתא <span class="math inline">\(\square\)</span> מוכלות בכדור ברדיוס <span class="math inline">\(r+x)\)</span>, ולכן כל תא בקוטר x שמכיל נקודה במרחק לכל היותר <span class="math inline">\(r\)</span> מ-<span class="math inline">\(\square\)</span> חייב להיות מוכל בהיפרקובייה <span class="math inline">\(H\)</span>בעלת אורך צלע <span class="math inline">\(2(r+x)+2x\)</span>. נפח ההיפרקובייה <span class="math inline">\(H\)</span> הוא <span class="math inline">\((2r+4x)^d\)</span>, ונפח כל אחד מהתאים ברמה של <span class="math inline">\(\square\)</span> הוא <span class="math inline">\(x^d\)</span>, כי לכולם אורך צלע זהה – <span class="math inline">\(x\)</span>. מכיוון שהתאים ברמה של <span class="math inline">\(\square\)</span> זרים זה לזה (וגם ל-<span class="math inline">\(\square\)</span>), נקבל שמספר התאים שמוכלים ב-<span class="math inline">\(H\)</span> הוא לכל היותר <span class="math inline">\((4+ \frac{2r}{x})^d\)</span>. מכיוון שהממד <span class="math inline">\(d\)</span> קבוע, נקבל שיש <span class="math inline">\(O((r/x)^d)\)</span> תאים כאלו.</p>
 </div>
 </div>
@@ -267,15 +267,15 @@
 <h3>
 <span class="header-section-number">11.3.1</span> סימולציית N הגופים<a class="anchor" aria-label="anchor" href="#N-body"><i class="fas fa-link"></i></a>
 </h3>
-<p>סימולציית N הגופים (<a href="https://en.wikipedia.org/wiki/N-body_simulation">N-body simulation</a>) משמשת לפתרון של בעיה נפוצה וחשובה במגוון תחומים בפיזיקה. משתמשים בסימולציה מהסוג הזה כאשר מעוניינים למדל מערכת פיזיקלית דינמית המערבת מספר רב של גופים המשפיעים זה על זה (למשל גרמי שמיים וכוחות הכבידה שלהם). ניתן לבצע חישובים מדויקים של התנועה המתקבלת מהאינטראקציה ההדדית בין שני גופים, אך כבר עבור מערכת של שלושה גופים החישובים נעשים מורכבים מדי, ולכן משתמשים בסימולציה מקורבת של המערכת.</p>
+<p>סימולציית N הגופים (<a href="https://en.wikipedia.org/wiki/N-body_simulation" target="_blank" rel="noopener noreferrer">N-body simulation</a>) משמשת לפתרון של בעיה נפוצה וחשובה במגוון תחומים בפיזיקה. משתמשים בסימולציה מהסוג הזה כאשר מעוניינים למדל מערכת פיזיקלית דינמית המערבת מספר רב של גופים המשפיעים זה על זה (למשל גרמי שמיים וכוחות הכבידה שלהם). ניתן לבצע חישובים מדויקים של התנועה המתקבלת מהאינטראקציה ההדדית בין שני גופים, אך כבר עבור מערכת של שלושה גופים החישובים נעשים מורכבים מדי, ולכן משתמשים בסימולציה מקורבת של המערכת.</p>
 <center>
-<img src="images/11/N-body_simulation.gif" width="75%"><br>
-סימולציה של N גופים, קרדיט: <a href="https://github.com/n3a9/nbody-simulation" class="uri">https://github.com/n3a9/nbody-simulation</a>
+<img src="../CG/images/11/N-body_simulation.gif" width="75%"><br>
+סימולציה של N גופים, קרדיט: <a href="https://github.com/n3a9/nbody-simulation" class="uri" target="_blank" rel="noopener noreferrer">https://github.com/n3a9/nbody-simulation</a>
 </center>
 <p><br></p>
 <p>כדי לחשב את התנועה של גוף יחיד בסימולציה של <span class="math inline">\(n\)</span> גופים, יש לחשב את הכוחות שמפעילים עליו <span class="math inline">\(n-1\)</span> הגופים האחרים. כלומר עבור גוף אחד נדרשים לנו <span class="math inline">\(\Omega(n)\)</span> חישובים, ולכן נדרשים לנו <span class="math inline">\(\Omega(n^2)\)</span> חישובים בסך הכול. האם יש דרך מהירה יותר לחישוב?
 נניח שמה שאנחנו צריכים לחשב עבור הסימולציה הוא המרחק בין כל שני גופים. יש <span class="math inline">\(n \choose 2\)</span> זוגות של גופים, ולכן לא ניתן לחשב את כל המרחקים באופן מדויק בזמן תת-ריבועי. לכן המטרה שלנו תהיה למצוא ייצוג קומפקטי של כל הקבוצה, שישמר את המבנה של המרחקים בין הגופים באופן מקורב.</p>
-<p><img src="images/11/N-body.jpg" align="left" width="45%">
+<p><img src="../CG/images/11/N-body.jpg" align="left" width="45%">
 נשים לב לאבחנה הבאה: אם יש לנו קבוצה <span class="math inline">\(S\)</span> של גופים הקרובים זה לזה
 יחסית לנקודה אחת <span class="math inline">\(t\)</span> שרחוקה מכולן, אז המרחק מ-<span class="math inline">\(t\)</span> לכל אחת מהנקודות ב-<span class="math inline">\(S\)</span> יהיה דומה. מכאן שמספיק לקחת נציג <span class="math inline">\(s\)</span> מהקבוצה <span class="math inline">\(S\)</span>, והמרחק בינו לבין <span class="math inline">\(t\)</span> יהיה קירוב טוב למרחק בין <span class="math inline">\(t\)</span> לכל אחת מהנקודות ב-<span class="math inline">\(S\)</span>. בעצם, ככל שהנקודה <span class="math inline">\(t\)</span> רחוקה מהקבוצה <span class="math inline">\(S\)</span>, כך ההבדל בין המרחקים השונים קטֵן, והקירוב משתפר.</p>
 <p>המבנה שנתאר בעמוד הבא מבוסס בדיוק על הרעיון הזה, ובהמשך נראה כיצד ניתן להשתמש בו עבור אלגוריתמי קירוב גיאומטריים.</p>
@@ -356,7 +356,7 @@
 </h4>
 <p>מהו ה-<span class="math inline">\(\varepsilon\)</span> הקטן ביותר עבורו זוג הקבוצות באיור הוא <span class="math inline">\(1/\varepsilon\)</span>-מופרד היטב?</p>
 <center>
-<img src="images/11/well-sep_q.jpg" style="width:75.0%">
+<img src="../CG/images/11/well-sep_q.jpg" style="width:75.0%">
 </center>
 <details><summary>
 (פתרון)
@@ -415,7 +415,7 @@
 <h3>
 <span class="header-section-number">11.4.1</span> פורשים גיאומטריים<a class="anchor" aria-label="anchor" href="#spanners"><i class="fas fa-link"></i></a>
 </h3>
-<p><img src="images/11/spanner-train.jpg" align="left" width="30%">
+<p><img src="../CG/images/11/spanner-train.jpg" align="left" width="30%">
 נניח שנתונה קבוצה <span class="math inline">\(P\)</span> של <span class="math inline">\(n\)</span> ערים, ואנחנו רוצים לבנות רשת של מסילות רכבת שיקשרו ביניהן. מצד אחד, נרצה שהמרחק בין שני אתרים <span class="math inline">\(p,q\in P\)</span> על גבי הרשת יהיה קרוב ככל האפשר למרחק האוקלידי ביניהם, <span class="math inline">\(\|p-q\|\)</span>. מצד אחר, בניית מסילות והפעלה של כל קו רכבת עולות לא מעט כסף, ולכן נרצה שמספר המסילות ברשת (או סכום האורכים שלהן) יהיה קטן ככל האפשר.</p>
 <div id="שאלה-למחשבה-מקרי-קיצון" class="section level4 unnumbered">
 <h4>שאלה למחשבה: מקרי קיצון<a class="anchor" aria-label="anchor" href="#%D7%A9%D7%90%D7%9C%D7%94-%D7%9C%D7%9E%D7%97%D7%A9%D7%91%D7%94-%D7%9E%D7%A7%D7%A8%D7%99-%D7%A7%D7%99%D7%A6%D7%95%D7%9F"><i class="fas fa-link"></i></a>
@@ -438,7 +438,7 @@
 </h4>
 <p>בכל אחד מהאיורים שלמטה ניתן לראות קבוצה של נקודות שחורות, ופורש שלהן שצלעותיו כחולות. בשני האיורים, כל הצלעות של הפורש הן באורך <span class="math inline">\(r\)</span>. מהו ה-stretch בכל אחד מהמקרים?</p>
 <center>
-<img src="images/11/spanner-ex.jpg" align="center" width="80%">
+<img src="../CG/images/11/spanner-ex.jpg" align="center" width="80%">
 </center>
 <details><summary>
 (פתרון)
@@ -466,7 +466,7 @@
 <div id="מעניין-לדעת-ה-stretch-של-גרף-דלוני" class="section level4 unnumbered">
 <h4>מעניין לדעת: ה-stretch של גרף דלוני<a class="anchor" aria-label="anchor" href="#%D7%9E%D7%A2%D7%A0%D7%99%D7%99%D7%9F-%D7%9C%D7%93%D7%A2%D7%AA-%D7%94-stretch-%D7%A9%D7%9C-%D7%92%D7%A8%D7%A3-%D7%93%D7%9C%D7%95%D7%A0%D7%99"><i class="fas fa-link"></i></a>
 </h4>
-<p>בשנת 1992 הראו זוג החוקרים (<a href="https://link.springer.com/article/10.1007/BF02187821">Keil and Gutwin</a>) שגרף דלוני הוא <span class="math inline">\(t\)</span>-פורש עבור
+<p>בשנת 1992 הראו זוג החוקרים (<a href="https://link.springer.com/article/10.1007/BF02187821" target="_blank" rel="noopener noreferrer">Keil and Gutwin</a>) שגרף דלוני הוא <span class="math inline">\(t\)</span>-פורש עבור
 <span class="math inline">\(t=4\pi\sqrt{3}/9\approx 2.41\)</span>.
 זהו רק חסם עליון על <span class="math inline">\(t\)</span>, כלומר ייתכן שגרף דלוני הוא <span class="math inline">\(t\)</span>-פורש עבור <span class="math inline">\(t\)</span> קטן יותר מ-2.41. במשך שנים רווחה ההשערה שגרף דלוני הוא <span class="math inline">\(\pi/2\)</span>-פורש, עד שבשנת 2008 היא הוכחה כשגויה, והחסם התחתון עומד כרגע על קצת יותר מ-<span class="math inline">\(\pi/2\)</span>. אחת השאלות הפתוחות החשובות ביותר בתחום היא סגירת הפער בין החסם העליון לתחתון.</p>
 </div>
@@ -581,7 +581,7 @@
   </div>
 
   <div class="col-12 col-md-6 mt-3">
-    <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>
+    <p>This book was built by the <a class="text-light" href="https://bookdown.org" target="_blank" rel="noopener noreferrer">bookdown</a> R package.</p>
   </div>
 
 </div></div>

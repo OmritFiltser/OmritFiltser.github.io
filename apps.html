@@ -1,72 +1,94 @@
-<H3>Apps and Tools</H3>
-<br/>
-<p>
-<a href="https://omrit.filtser.com/conferences/conferences.html">List of CG-related conferences</a> (manually updated by friends and me)
-</p>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apps &amp; tools | Omrit Filtser</title>
+  <meta name="description" content="Interactive computational geometry applets, Ipe drawing tools, presentation templates and a list of geometry conferences.">
+  <link rel="canonical" href="https://omrit.filtser.com/apps.html">
+  <link rel="icon" type="image/svg+xml" href="assets/triangulation.svg">
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="masthead">
+      <a class="brand" href="index.html">
+        <img src="assets/triangulation.svg" alt="" width="42" height="42">
+        Omrit Filtser
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="publications.html">Publications</a>
+        <a href="videos.html">Videos</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="team.html">Team</a>
+        <a href="apps.html" aria-current="page">Tools</a>
+        <a href="personal.html">Personal</a>
+      </nav>
+    </header>
 
-<H4>Ipe</H4>
-<p>
-Ipelets (vibe coded):
-<ul>
-<li>
-	<a href="./files/DiscreteFrechetDistance.lua">Discrete Frechet distance diagram</a>
-</li>
-<li>
-	<a href="./files/Graphs.lua">Graphs</a>
-</li>
-<li>
-	<a href=""./files/circle_tangents.lua">Circle Tangents</a>: draw the two tangent segments from a point to a circle, or the two outer or internal (crossing) common tangent segments of two circles.<br>
-<img
-  src="./files/circle_tangents_overview.png"
-  alt="Three tangent constructions: point to circle, outer tangents, and internal crossing tangents."
-  width="1200"
-  height="340"
-  style="max-width: 100%; height: auto;"
->
-</li>
+    <main id="main">
+      <header class="page-head">
+        <h1>Apps &amp; tools</h1>
+      </header>
+      <section class="chapter" id="applets">
+        <h2>Interactive geometry</h2>
+        <div>
+          <p>I built these JavaScript applets with help from ChatGPT to illustrate ideas from computational geometry.</p>
+          <ul class="resource-list">
+            <li><a href="apps/flip-crossings.html" target="_blank" rel="noopener noreferrer">Uncrossing line segments</a></li>
+            <li><a href="apps/k-hop-applet.html" target="_blank" rel="noopener noreferrer"><i>k</i>-hop domination in polyominoes</a></li>
+            <li><a href="apps/vis-pol-applet.html" target="_blank" rel="noopener noreferrer">Visibility polygons</a></li>
+            <li><a href="apps/voronoi-applet.html" target="_blank" rel="noopener noreferrer">Voronoi diagrams and Delaunay triangulations</a></li>
+            <li><a href="apps/1D-Frechet-applet.html" target="_blank" rel="noopener noreferrer">Discrete Fréchet distance in one dimension</a></li>
+          </ul>
+          <h3>GeoGebra</h3>
+          <p><a href="https://www.geogebra.org/m/f8uabaws" target="_blank" rel="noopener noreferrer">Robustly guarding polygons: computing the visibility polygon</a></p>
+        </div>
+      </section>
 
-</ul>
+      <section class="chapter" id="ipe">
+        <h2>Ipe tools</h2>
+        <div>
+          <p>Download my Ipelets for drawing geometric figures in Ipe.</p>
+          <ul class="resource-list">
+            <li><a href="files/DiscreteFrechetDistance.lua" download>Discrete Fréchet distance diagram</a> (Lua)</li>
+            <li><a href="files/Graphs.lua" download>Graphs</a> (Lua)</li>
+            <li>
+              <a href="files/circle_tangents.lua" download>Circle tangents</a> (Lua)
+              <p>Draw two tangents from a point to a circle, or draw the outer or inner common tangents of two circles.</p>
+              <img src="files/circle_tangents_overview.png" alt="Three constructions with tangents from a point, outer common tangents, and crossing inner tangents." width="1200" height="340" loading="lazy">
+            </li>
+          </ul>
+          <p><a href="files/ipe_presentation.zip" download>My Ipe presentation template</a> (ZIP, also supports Hebrew)</p>
+        </div>
+      </section>
 
-<a href="./files/ipe_presentation.zip">My ipe presentation template</a> (also works with Hebrew)
-</p>
+      <section class="chapter" id="other-apps">
+        <h2>Apps by others</h2>
+        <div>
+          <ul class="resource-list">
+            <li><a href="https://arikrosen.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">The Gate Cover Problem in Thin Polyominoes</a> by Ariel Rosenberg</li>
+            <li><a href="apps/polygon-applet-ofir.html" target="_blank" rel="noopener noreferrer">Polygons</a> by Ofir Yomtovyan</li>
+            <li><a href="files/FrechetWithShortcuts.zip" download>The discrete Fréchet distance with shortcuts</a> by Noa Ben Israel (ZIP)</li>
+          </ul>
+        </div>
+      </section>
 
-<H4>Simulators and Visualizations</H4>
-<p>
-I'm also using chatGPT to vibe code some cute and simple JavaScript applets.
-<ul>
-<li>
-	<a href="apps/flip-crossings.html" target="_blank">Uncrossing Line Segments</a>
-</li>
-<li>
-	<a href="apps/k-hop-applet.html" target="_blank">k-hop domination in polyomines</a>
-</li>
-<li>
-	<a href="apps/vis-pol-applet.html" target="_blank">Illustrating visibility polygons</a>
-</li>
-<li>
-	<a href="apps/voronoi-applet.html" target="_blank">Voronoi diagram and Delaunay Triangulation</a>
-</li>
-<li>
-	<a href="apps/1D-Frechet-applet.html" target="_blank">Discrete Fréchet distance in 1D</a>
-</li>
-</ul>
+      <section class="chapter" id="conferences">
+        <h2>Conferences</h2>
+        <div>
+          <p>My friends and I maintain a list of <a href="conferences/conferences.html" target="_blank" rel="noopener noreferrer">computational geometry conferences</a>.</p>
+        </div>
+      </section>
+    </main>
 
-Apps by others:
-<ul>
-<li>
-	<a href="https://arikrosen.pythonanywhere.com/" target="_blank">The Gate Cover Problem in Thin Polyominos (by Ariel Rosenberg)</a>
-</li>
-<li>
-	<a href="apps/polygon-applet-ofir.html" target="_blank">Polygons (by Ofir Yomtovyan)</a>
-</li>
-<li>
-	<a href="/files/FrechetWithShortcuts.zip" target="_blank">The discrete Fréchet distance with shortcuts (by Noa Ben Israel)</a>
-</li>
-</ul>
-
-Some visualizations using Geogebra:
-<ul>
-<li><a href="https://www.geogebra.org/m/f8uabaws">Robustly guarding polygons: computing the visibility polygon </a></li>
-</ul>
-</p>
-
+    <footer class="footer">
+      <span>Omrit Filtser · The Open University of Israel</span>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </div>
+</body>
+</html>
